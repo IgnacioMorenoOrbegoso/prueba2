@@ -9,11 +9,11 @@ body {
   font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   color: #1f2937;
-  background-color: #f8fafc; /* 60% fondo neutro claro */
+  background-color: #ffffff; /* f8fafc 60% fondo neutro claro */
 }
 
 .container {
-  width: 90%;
+  width: 70%;
   max-width: 1000px;
   margin: 0 auto;
 }
