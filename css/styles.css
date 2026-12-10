@@ -8,21 +8,22 @@
 body {
   font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
-  color: #1f2937;
-  background-color: #ffffff; /* f8fafc 60% fondo neutro claro */
+  color: #f8fafc;
+  background-color: #090d16; /* Cambio brusco: fondo oscuro */
 }
 
 .container {
-  width: 70%;
+  width: 90%;
   max-width: 1000px;
   margin: 0 auto;
 }
 
 /* Header */
 .site-header {
-  background-color: #1e293b; /* 30% color secundario */
+  background-color: #7e22ce; /* Morado intenso */
   color: #ffffff;
   padding: 1rem 0;
+  border-bottom: 4px solid #facc15;
 }
 
 .header-content {
@@ -42,9 +43,9 @@ body {
 }
 
 .nav-list a {
-  color: #ffffff;
+  color: #fef08a;
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 700;
 }
 
 .nav-list a:hover {
@@ -53,40 +54,42 @@ body {
 
 /* Hero */
 .hero {
-  background-color: #ffffff;
+  background-color: #1e1b4b;
+  color: #ffffff;
   padding: 2.5rem 2rem;
   margin: 2rem 0;
   border-radius: 8px;
-  border: 1px solid #e2e8f0;
+  border: 2px solid #f43f5e;
   text-align: center;
 }
 
 .hero h2 {
   font-size: 1.8rem;
   margin-bottom: 0.5rem;
+  color: #facc15;
 }
 
 .hero p {
-  color: #475569;
+  color: #e2e8f0;
   margin-bottom: 1.5rem;
 }
 
-/* Botón principal (10% color de acento con alto contraste) */
+/* Botón principal */
 .btn-primary {
   display: inline-block;
-  background-color: #1d4ed8;
+  background-color: #e11d48; /* Rojo/fucsia llamativo */
   color: #ffffff;
   padding: 0.75rem 1.5rem;
-  border: none;
+  border: 2px solid #facc15;
   border-radius: 6px;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 700;
   text-decoration: none;
   cursor: pointer;
 }
 
 .btn-primary:hover {
-  background-color: #1e40af;
+  background-color: #be123c;
 }
 
 /* Foco visible para navegación con teclado (WCAG) */
@@ -94,7 +97,7 @@ a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 select:focus-visible {
-  outline: 3px solid #7030a0;
+  outline: 3px solid #22d3ee;
   outline-offset: 3px;
 }
 
@@ -107,6 +110,7 @@ select:focus-visible {
 .form-section h2 {
   margin-bottom: 1rem;
   font-size: 1.4rem;
+  color: #facc15;
 }
 
 .rooms-grid {
@@ -116,8 +120,9 @@ select:focus-visible {
 }
 
 .card {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: #facc15; /* Amarillo brillante */
+  color: #090d16;
+  border: 3px solid #ec4899;
   border-radius: 8px;
   padding: 1.5rem;
   flex: 1 1 280px;
@@ -125,12 +130,14 @@ select:focus-visible {
 
 .card h3 {
   margin-bottom: 0.5rem;
+  color: #090d16;
 }
 
 .card p {
-  color: #475569;
+  color: #18181b;
   font-size: 0.95rem;
   margin-bottom: 1rem;
+  font-weight: 500;
 }
 
 .badge {
@@ -138,23 +145,24 @@ select:focus-visible {
   padding: 0.25rem 0.6rem;
   border-radius: 999px;
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .badge.available {
-  background-color: #dcfce7;
-  color: #166534;
+  background-color: #064e3b;
+  color: #a7f3d0;
 }
 
 .badge.busy {
-  background-color: #fee2e2;
-  color: #991b1b;
+  background-color: #4c0519;
+  color: #fecdd3;
 }
 
 /* Formulario */
 .form-section {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
+  background-color: #172554;
+  color: #ffffff;
+  border: 2px solid #38bdf8;
   border-radius: 8px;
   padding: 2rem;
   margin-bottom: 3rem;
@@ -176,23 +184,27 @@ select:focus-visible {
 label {
   font-weight: 600;
   font-size: 0.95rem;
+  color: #fef08a;
 }
 
 input,
 select {
   padding: 0.6rem;
-  border: 1px solid #94a3b8;
+  border: 2px solid #facc15;
   border-radius: 6px;
   font-size: 1rem;
+  background-color: #ffffff;
+  color: #090d16;
 }
 
 /* Footer */
 .site-footer {
-  background-color: #1e293b;
-  color: #cbd5e1;
+  background-color: #831843;
+  color: #fdf2f8;
   text-align: center;
   padding: 1.25rem 0;
   font-size: 0.9rem;
+  border-top: 4px solid #facc15;
 }
 
 /* Responsive para móvil */
